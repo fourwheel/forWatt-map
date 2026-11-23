@@ -4,6 +4,7 @@
   "note": "Diese Liste ist die Datenquelle für das Overlay. Zum Aktualisieren einfach Einträge in 'operators' ergänzen/entfernen und committen. 'aliases' erzwingt bei Bedarf eine bestimmte VNB-Zuordnung (Name des MSB -> exakter VNB-Name im Datensatz).",
   "operators": [
     "50Hertz Transmission GmbH",
+    "decarbon1ze GmbH",
     "Stadtwerke Delitzsch GmbH",
     "Elektroenergieversorgung Cottbus GmbH",
     "Energienetze Berlin GmbH",
